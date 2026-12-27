@@ -161,7 +161,7 @@ export default function Home() {
     <main>
       <header className="site-header">
         <a className="brand" href="#inicio" aria-label="Leilane Gomide — início">
-          <span className="brand-mark">LG</span>
+          <img className="brand-mark" src="/favicon.png" alt="Monograma LG" width={42} height={42} />
           <span><strong>Leilane Gomide</strong><small>Psicóloga Clínica</small></span>
         </a>
         <nav aria-label="Navegação principal">
@@ -328,7 +328,7 @@ export default function Home() {
       </section>
 
       <footer>
-        <div className="footer-brand"><span className="brand-mark">LG</span><div><strong>Leilane Gomide</strong><small>Psicóloga Clínica</small></div></div>
+        <div className="footer-brand"><img className="brand-mark" src="/favicon.png" alt="Monograma LG" width={42} height={42} /><div><strong>Leilane Gomide</strong><small>Psicóloga Clínica</small></div></div>
         <div><span>Atendimentos</span><p>Online e presencial<br />João Pessoa · PB</p></div>
         <div><span>Navegação</span><a href="#sobre">Sobre</a><a href="#atuacao">Atuação</a><a href="#localizacao">Localização</a></div>
         <div><span>Informação profissional</span><p>CRP 13/4431<br /><a href="tel:+5583987877257">(83) 98787-7257</a><br />© 2026 Leilane Gomide</p></div>
